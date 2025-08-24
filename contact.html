@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="צור קשר עם הדוגמנית - טופס יצירת קשר ופרטי התקשרות">
+    <title>צור קשר - תיק עבודות דוגמנית</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>שם הדוגמנית</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">בית</a></li>
+                    <li><a href="gallery.html" class="nav-link">גלריה</a></li>
+                    <li><a href="about.html" class="nav-link">אודות</a></li>
+                    <li><a href="contact.html" class="nav-link active">צור קשר</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contact Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>צור קשר</h1>
+            <p>נשמח לשמוע ממך</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>פרטי התקשרות</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>טלפון</h4>
+                                <p>+972-XX-XXXXXXX</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>אימייל</h4>
+                                <p>email@example.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>וואטסאפ</h4>
+                                <p>+972-XX-XXXXXXX</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>אינסטגרם</h4>
+                                <p>@username</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links-contact">
+                        <h3>עקבו אחריי ברשתות החברתיות</h3>
+                        <div class="social-buttons">
+                            <a href="https://wa.me/972XXXXXXXXX" class="social-btn whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                וואטסאפ
+                            </a>
+                            <a href="mailto:email@example.com" class="social-btn email">
+                                <i class="fas fa-envelope"></i>
+                                אימייל
+                            </a>
+                            <a href="https://instagram.com/username" class="social-btn instagram" target="_blank">
+                                <i class="fab fa-instagram"></i>
+                                אינסטגרם
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h2>שלח הודעה</h2>
+                    <form id="contactForm" class="form">
+                        <div class="form-group">
+                            <label for="name">שם מלא *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">אימייל *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">טלפון</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">נושא</label>
+                            <select id="subject" name="subject">
+                                <option value="">בחר נושא</option>
+                                <option value="photoshoot">צילום מקצועי</option>
+                                <option value="campaign">קמפיין</option>
+                                <option value="fashion-show">הצגת אופנה</option>
+                                <option value="other">אחר</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">הודעה *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">שלח הודעה</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Availability Section -->
+    <section class="availability-section">
+        <div class="container">
+            <h2>זמינות</h2>
+            <div class="availability-grid">
+                <div class="availability-item">
+                    <div class="availability-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>זמינות</h3>
+                    <p>זמינה לפרויקטים חדשים</p>
+                </div>
+                
+                <div class="availability-item">
+                    <div class="availability-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>אזור עבודה</h3>
+                    <p>תל אביב והמרכז</p>
+                </div>
+                
+                <div class="availability-item">
+                    <div class="availability-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>זמן תגובה</h3>
+                    <p>עד 24 שעות</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>שם הדוגמנית</h3>
+                    <p>דוגמנית מקצועית עם ניסיון רב בתעשיית האופנה</p>
+                </div>
+                <div class="footer-section">
+                    <h3>יצירת קשר</h3>
+                    <div class="social-links">
+                        <a href="https://wa.me/972XXXXXXXXX" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:email@example.com"><i class="fas fa-envelope"></i></a>
+                        <a href="https://instagram.com/username" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 כל הזכויות שמורות</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html> 

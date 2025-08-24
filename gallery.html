@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="גלריה מקצועית של דוגמנית - תמונות סטודיו, צילומי חוץ וקמפיינים">
+    <title>גלריה - תיק עבודות דוגמנית</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>שם הדוגמנית</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">בית</a></li>
+                    <li><a href="gallery.html" class="nav-link active">גלריה</a></li>
+                    <li><a href="about.html" class="nav-link">אודות</a></li>
+                    <li><a href="contact.html" class="nav-link">צור קשר</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Gallery Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>גלריה</h1>
+            <p>אוסף עבודות מקצועיות</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">הכל</button>
+                <button class="filter-btn" data-filter="studio">סטודיו</button>
+                <button class="filter-btn" data-filter="outdoor">חוץ</button>
+                <button class="filter-btn" data-filter="campaigns">קמפיינים</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Studio Images -->
+                <div class="gallery-item" data-category="studio">
+                    <img src="images/studio-1.jpg" alt="צילום סטודיו 1">
+                    <div class="gallery-overlay">
+                        <h3>צילום סטודיו</h3>
+                        <p>צילום מקצועי בסטודיו</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="studio">
+                    <img src="images/studio-2.jpg" alt="צילום סטודיו 2">
+                    <div class="gallery-overlay">
+                        <h3>צילום סטודיו</h3>
+                        <p>צילום מקצועי בסטודיו</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="studio">
+                    <img src="images/studio-3.jpg" alt="צילום סטודיו 3">
+                    <div class="gallery-overlay">
+                        <h3>צילום סטודיו</h3>
+                        <p>צילום מקצועי בסטודיו</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="studio">
+                    <img src="images/studio-4.jpg" alt="צילום סטודיו 4">
+                    <div class="gallery-overlay">
+                        <h3>צילום סטודיו</h3>
+                        <p>צילום מקצועי בסטודיו</p>
+                    </div>
+                </div>
+
+                <!-- Outdoor Images -->
+                <div class="gallery-item" data-category="outdoor">
+                    <img src="images/outdoor-1.jpg" alt="צילום חוץ 1">
+                    <div class="gallery-overlay">
+                        <h3>צילום חוץ</h3>
+                        <p>צילום מקצועי בחוץ</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="outdoor">
+                    <img src="images/outdoor-2.jpg" alt="צילום חוץ 2">
+                    <div class="gallery-overlay">
+                        <h3>צילום חוץ</h3>
+                        <p>צילום מקצועי בחוץ</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="outdoor">
+                    <img src="images/outdoor-3.jpg" alt="צילום חוץ 3">
+                    <div class="gallery-overlay">
+                        <h3>צילום חוץ</h3>
+                        <p>צילום מקצועי בחוץ</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="outdoor">
+                    <img src="images/outdoor-4.jpg" alt="צילום חוץ 4">
+                    <div class="gallery-overlay">
+                        <h3>צילום חוץ</h3>
+                        <p>צילום מקצועי בחוץ</p>
+                    </div>
+                </div>
+
+                <!-- Campaign Images -->
+                <div class="gallery-item" data-category="campaigns">
+                    <img src="images/campaign-1.jpg" alt="קמפיין 1">
+                    <div class="gallery-overlay">
+                        <h3>קמפיין אופנה</h3>
+                        <p>קמפיין מקצועי</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="campaigns">
+                    <img src="images/campaign-2.jpg" alt="קמפיין 2">
+                    <div class="gallery-overlay">
+                        <h3>קמפיין אופנה</h3>
+                        <p>קמפיין מקצועי</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="campaigns">
+                    <img src="images/campaign-3.jpg" alt="קמפיין 3">
+                    <div class="gallery-overlay">
+                        <h3>קמפיין אופנה</h3>
+                        <p>קמפיין מקצועי</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="campaigns">
+                    <img src="images/campaign-4.jpg" alt="קמפיין 4">
+                    <div class="gallery-overlay">
+                        <h3>קמפיין אופנה</h3>
+                        <p>קמפיין מקצועי</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+        <button class="lightbox-prev" id="lightbox-prev">&#10094;</button>
+        <button class="lightbox-next" id="lightbox-next">&#10095;</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>שם הדוגמנית</h3>
+                    <p>דוגמנית מקצועית עם ניסיון רב בתעשיית האופנה</p>
+                </div>
+                <div class="footer-section">
+                    <h3>יצירת קשר</h3>
+                    <div class="social-links">
+                        <a href="https://wa.me/972XXXXXXXXX" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:email@example.com"><i class="fas fa-envelope"></i></a>
+                        <a href="https://instagram.com/username" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 כל הזכויות שמורות</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html> 
